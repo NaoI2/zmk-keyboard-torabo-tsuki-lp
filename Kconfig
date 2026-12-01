@@ -8,4 +8,6 @@ config ZMK_DEFAULT_LAYER_STUDIO_RPC
 
 config ZMK_DEFAULT_LAYER_OS_DETECTION
     bool
-    default n
+    default y
+
+rsource "src/os-detection/Kconfig"

@@ -3,6 +3,8 @@ https://github.com/cormoran/zmk-feature-default-layer
 commit b25cb5b324da2d9bbc84e1877c775f5b2b7c6845 (MIT, LICENSE included).
 Handler adapted to v0.3 endpoint indexing (USB=0, BLE starts after USB),
 v0.3 endpoint function names, and secured Studio RPC.
-The local persistence/activation engine uses Zephyr settings and v0.3 keymap APIs.
-Only the existing base layers 0, 3 and 6 can be selected; OS detection is disabled.
-No upstream default-layer module or custom-settings module is also loaded.
+Local engine persists endpoint and OS mappings using Zephyr settings.
+Endpoint values: -1 unset, -2 follow OS, otherwise valid keymap layer index.
+OS values: -1 unset, otherwise valid keymap layer index.
+The previously applied default layer is deactivated when switching.
+The original OS base layers 3 and 6 are also cleared; layer 0 remains fallback.

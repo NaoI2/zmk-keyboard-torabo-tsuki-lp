@@ -6,3 +6,7 @@ endif()
 if(CONFIG_ZMK_DEFAULT_LAYER AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
   add_subdirectory(src/default-layer)
 endif()
+
+if(CONFIG_ZMK_OS_DETECTION AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+  add_subdirectory(src/os-detection)
+endif()
