@@ -136,7 +136,7 @@ static int handle_get_device_info(const zmk_device_info_GetDeviceInfoRequest *re
     strncpy(result.build.build_timestamp, BUILD_TIMESTAMP,
             sizeof(result.build.build_timestamp) - 1);
 
-    strncpy(result.build.board, CONFIG_BOARD, sizeof(result.build.board) - 1);
+    strncpy(result.build.board, DYA_DEVICE_INFO_BOARD, sizeof(result.build.board) - 1);
 
     fill_build_hash(result.build.build_hash, sizeof(result.build.build_hash));
 

@@ -52,6 +52,7 @@ if(CONFIG_ZMK_DEVICE_INFO)
             ZMK_CONFIG_BUILD_VERSION="${ZMK_CONFIG_BUILD_VERSION}"
             MODULE_BUILD_VERSION="${MODULE_BUILD_VERSION}"
             BUILD_TIMESTAMP="${BUILD_TIMESTAMP}"
+            DYA_DEVICE_INFO_BOARD="${BOARD}"
         )
 
         # Emit a GNU build-id (SHA1 of the linked image) so a running device can
