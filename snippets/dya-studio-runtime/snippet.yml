@@ -1,0 +1,4 @@
+name: dya-studio-runtime
+append:
+  EXTRA_DTC_OVERLAY_FILE: dya-studio-runtime.overlay
+  EXTRA_CONF_FILE: dya-studio-runtime.conf

@@ -4,11 +4,18 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: sekigon-gonnoc
       url-base: https://github.com/sekigon-gonnoc
+    - name: cormoran
+      url-base: https://github.com/cormoran
   projects:
     - name: zmk
-      remote: zmkfirmware
-      revision: v0.3
+      remote: cormoran
+      # v0.3-branch+dya: retain the BMP Boost / Zephyr 3.5 baseline.
+      revision: 4493783ef88ce2e653bf8217c92ee17140df71e3
       import: app/west.yml
+    - name: zmk-module-runtime-input-processor
+      remote: cormoran
+      # Last revision before the module migrated to ZMK v0.4 APIs.
+      revision: dbf92f764de8b6ffd60bf5850514302875fe2570
     - name: zmk-component-bmp-boost
       remote: sekigon-gonnoc
       import: west.yml
