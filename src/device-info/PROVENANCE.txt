@@ -1,0 +1,7 @@
+Upstream: https://github.com/cormoran/zmk-feature-device-info
+Commit: 8cedd2dd9f04e19ea5a17b94914dd47a09d8db11
+MIT license included.
+Local change: use zephyr_linker_sources(SECTIONS ...) for Zephyr 3.5;
+ROM_SECTIONS is not a valid linker-snippet location in that version.
+The build-id output section and all device-info RPC fields are retained.
+The module is built from this repository instead of the removed west project.

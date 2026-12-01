@@ -10,3 +10,7 @@ endif()
 if(CONFIG_ZMK_OS_DETECTION AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
   add_subdirectory(src/os-detection)
 endif()
+
+if(CONFIG_ZMK_DEVICE_INFO AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+  add_subdirectory(src/device-info)
+endif()
