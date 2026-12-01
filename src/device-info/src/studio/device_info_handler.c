@@ -5,8 +5,7 @@
 
 #include <zephyr/device.h>
 #include <zephyr/kernel.h>
-#include <zephyr/version.h>
-#include <app_version.h>
+#include <version.h>
 
 #if IS_ENABLED(CONFIG_HWINFO)
 #include <zephyr/drivers/hwinfo.h>
