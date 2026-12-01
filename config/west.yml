@@ -16,6 +16,9 @@ manifest:
       remote: cormoran
       # Last revision before the module migrated to ZMK v0.4 APIs.
       revision: dbf92f764de8b6ffd60bf5850514302875fe2570
+    - name: zmk-module-ble-management
+      remote: cormoran
+      revision: 851661cd21f2aded8ec649da86e01a207dc4b973
     - name: zmk-component-bmp-boost
       remote: sekigon-gonnoc
       import: west.yml

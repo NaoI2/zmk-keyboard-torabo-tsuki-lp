@@ -1,0 +1,11 @@
+config ZMK_DEFAULT_LAYER
+    bool "Connection-specific default base layers"
+    select SETTINGS
+
+config ZMK_DEFAULT_LAYER_STUDIO_RPC
+    bool "Connection default layer Studio RPC"
+    depends on ZMK_DEFAULT_LAYER && ZMK_STUDIO
+
+config ZMK_DEFAULT_LAYER_OS_DETECTION
+    bool
+    default n
