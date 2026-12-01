@@ -1,0 +1,24 @@
+#include <zephyr/dt-bindings/input/input-event-codes.h>
+#include <input/processors.dtsi>
+#include <input/processors/runtime-input-processor.dtsi>
+
+// Keep the PAW3222 sensor and the existing right-hand orientation.
+&pointing_listener {
+    input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+                       <&mouse_runtime_input_processor>;
+
+    scroller {
+        layers = <9>;
+        input-processors = <&zip_xy_to_scroll_mapper>,
+                           <&zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+                           <&scroll_runtime_input_processor>;
+        // Do not apply the base pointer processor to scrolling as well.
+        /delete-property/ process-next;
+    };
+};
+
+&scroll_runtime_input_processor {
+    // Preserve the original 1/12 scrolling scale (module default is 1/60).
+    scale-multiplier = <1>;
+    scale-divisor = <12>;
+};

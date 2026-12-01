@@ -3,3 +3,18 @@ if(CONFIG_SHIELD_TORABO_TSUKI_LP_LEFT OR CONFIG_SHIELD_TORABO_TSUKI_LP_RIGHT)
   zephyr_include_directories(${APPLICATION_SOURCE_DIR}/include)
   zephyr_library_sources(src/board.c src/mini_trackpad_init_reg.c)
 endif()
+if(CONFIG_ZMK_DEFAULT_LAYER AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+  add_subdirectory(src/default-layer)
+endif()
+
+if(CONFIG_ZMK_OS_DETECTION AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+  add_subdirectory(src/os-detection)
+endif()
+
+if(CONFIG_ZMK_DEVICE_INFO AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+  add_subdirectory(src/device-info)
+endif()
+
+if(CONFIG_ZMK_WATCHDOG AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+  add_subdirectory(src/watchdog)
+endif()

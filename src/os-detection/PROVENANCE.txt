@@ -1,0 +1,11 @@
+OS module provenance:
+https://github.com/cormoran/zmk-feature-os-detection
+commit 3052679f645b8fc1997275c2eaa6b86bdd55ca01 (MIT, LICENSE included).
+Local v0.3 adaptations:
+- zmk_endpoints_selected API.
+- Zephyr 3.5 ATT permission-check observation via --wrap=bt_gatt_check_perm.
+  Original permission decisions are passed through unchanged.
+- Standard settings-backed persistent per-profile manual OS overrides.
+- Automatic guesses are recomputed, not written on every reconnect.
+- Auto-layer switching is owned only by the torabo default-layer adapter.
+- Upstream BLE classifier intentionally cannot distinguish every OS pair.
