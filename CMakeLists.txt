@@ -14,3 +14,7 @@ endif()
 if(CONFIG_ZMK_DEVICE_INFO AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
   add_subdirectory(src/device-info)
 endif()
+
+if(CONFIG_ZMK_WATCHDOG AND CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+  add_subdirectory(src/watchdog)
+endif()

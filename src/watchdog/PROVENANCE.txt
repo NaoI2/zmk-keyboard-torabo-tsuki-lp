@@ -1,0 +1,5 @@
+Upstream: https://github.com/cormoran/zmk-feature-watchdog
+Commit: 84ad14c6c3645dc40b23f45d08ab45418655f912 (MIT license included).
+Local change: use Zephyr 3.5 z_arch_esf_t for the fatal callback and
+record builder, including the public prototype and test declaration.
+The ARM basic frame fields and incident logging behavior are retained.

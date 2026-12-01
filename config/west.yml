@@ -22,9 +22,6 @@ manifest:
     - name: zmk-module-settings-rpc
       remote: cormoran
       revision: 78f86df9e6c5edaf57bef3ccbd7f360cfdf49291
-    - name: zmk-feature-watchdog
-      remote: cormoran
-      revision: 84ad14c6c3645dc40b23f45d08ab45418655f912
     - name: zmk-feature-kscan-diagnostics
       remote: cormoran
       revision: 1432f7fe0cfe903cd7d3c9931ae6bd6f2e1f328e
